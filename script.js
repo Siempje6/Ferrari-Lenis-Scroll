@@ -1,6 +1,38 @@
 document.addEventListener("DOMContentLoaded", () => {
+    gsap.registerPlugin(ScrollTrigger);
 
-    // LENIS
+    const heroVideo = document.querySelector(".hero-video");
+    const line1 = document.querySelector(".line1");
+    const line2 = document.querySelector(".line2");
+
+    const heroTL = gsap.timeline({
+        scrollTrigger: {
+            trigger: ".hero",
+            start: "top top",
+            end: "bottom top",
+            scrub: true,
+            pin: true
+        }
+    });
+
+    heroTL.to(heroVideo, {
+        width: "40%",
+        height: "20%",
+        top: "50%",
+        left: "50%",
+        borderRadius: "40px",
+        xPercent: -50,
+        yPercent: -50,
+        duration: 1,
+        ease: "power1.out"
+    });
+
+    heroTL.fromTo(line1, { x: "-100%" }, { x: "100%", ease: "linear", duration: 1 }, "<");
+    heroTL.fromTo(line2, { x: "100%" }, { x: "-100%", ease: "linear", duration: 1 }, "<");
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+
     const lenis = new Lenis();
     lenis.on("scroll", ScrollTrigger.update);
 
@@ -20,7 +52,6 @@ document.addEventListener("DOMContentLoaded", () => {
             const service = entry.target;
             const imgContainer = service.querySelector(".img");
 
-            // WIDTH ANIMATION (30% → 100%)
             ScrollTrigger.create({
                 trigger: service,
                 start: "bottom bottom",
@@ -28,7 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 scrub: true,
                 onUpdate: (self) => {
                     let progress = self.progress;
-                    let newWidth = 30 + 70 * progress; 
+                    let newWidth = 30 + 70 * progress;
                     gsap.to(imgContainer, {
                         width: newWidth + "%",
                         duration: 0.1,
@@ -37,7 +68,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 },
             });
 
-            // HEIGHT ANIMATION (210px → 510px)
             ScrollTrigger.create({
                 trigger: service,
                 start: "top bottom",

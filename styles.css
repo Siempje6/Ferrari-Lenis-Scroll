@@ -14,7 +14,6 @@ body {
     width: 100%;
 }
 
-.hero,
 .footer {
     width: 100%;
     height: 100vh;
@@ -70,4 +69,70 @@ img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+
+.site-header {
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+    z-index: 10;
+    color: #fff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.header-left, .header-right {
+    position: relative;
+    left: 0px;
+    font-size: 1.2rem;
+}
+
+.header-center .header-logo {
+    height: 40px;
+    width: auto;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+}
+
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.hero-back-text {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  z-index: 1; 
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.hero-back-text h1 {
+  font-size: 5rem;
+  text-transform: uppercase;
+  margin: 0.2em 0;
+  white-space: nowrap;
 }
