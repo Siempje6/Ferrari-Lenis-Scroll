@@ -1,3 +1,5 @@
+@import url('css/fonts.css');
+
 * {
     margin: 0;
     padding: 0;
@@ -5,7 +7,7 @@
 }
 
 body {
-    font-family: "Gill Sans", sans-serif;
+    font-family: Mona Sans Variable, Arial, sans-serif;
     background: #000;
     color: #fff;
 }
@@ -52,6 +54,10 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+}
+
+.service-info h1 {
+    cursor: pointer;
 }
 
 .service-img {
@@ -135,4 +141,11 @@ img {
   text-transform: uppercase;
   margin: 0.2em 0;
   white-space: nowrap;
+}
+
+.highlighted {
+  color: #d80010;
+  font-family: 'Brier', serif;
+  font-weight: bold;
+  font-size: 70px;
 }

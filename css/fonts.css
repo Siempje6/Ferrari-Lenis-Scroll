@@ -1,0 +1,19 @@
+/* Brier Regular */
+@font-face {
+  font-family: 'Brier';
+  src: url('fonts/brier/Brier-Regular.woff2') format('woff2'),
+       url('fonts/brier/Brier-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Brier Bold */
+@font-face {
+  font-family: 'Brier';
+  src: url('fonts/brier/Brier-Bold.woff2') format('woff2'),
+       url('fonts/brier/Brier-Bold.woff') format('woff');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
